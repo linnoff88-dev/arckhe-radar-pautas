@@ -26,7 +26,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent
-UA = {"User-Agent": "Mozilla/5.0 (radar-pautas; +https://github.com/linnoff88-dev/radar-pautas)"}
+UA = {"User-Agent": "Mozilla/5.0 (radar-pautas; +https://github.com/linnoff88-dev/arckhe-radar-pautas)"}
 PRODUCOES = Path.home() / "projetos/wifi/PRODUCOES-VIDEO.md"
 SAIDA = Path(os.environ.get("RADAR_SAIDA", Path.home() / "projetos/output/radar-pautas"))
 PARADAS = set("""a o as os de da do das dos e em no na nos nas um uma uns umas para por com sem que se ao à é the a an of to in on for and or with by from at is are was be as it its this that new how why what you your
@@ -248,7 +248,7 @@ def pagina(pautas, meta):
 </div></article>""")
     return f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Radar de pautas — {meta['quando']}</title><style>
-body{{margin:0;background:#0c0c10;color:#f5f5f7;font:16px/1.5 Inter,system-ui,sans-serif}}main{{max-width:880px;margin:0 auto;padding:32px 18px}}
+body{{margin:0;background:#0a0a14;color:#f5f5f7;font:16px/1.5 Inter,system-ui,sans-serif}}main{{max-width:880px;margin:0 auto;padding:32px 18px}}
 h1{{font:800 2rem/1.1 Sora,system-ui,sans-serif;margin:0 0 6px}}h1 span{{color:#FACC15}}.top{{color:#aab4c3;margin-bottom:24px}}
 article{{display:flex;gap:16px;border:1px solid #2a2a35;border-radius:14px;padding:18px;margin:14px 0;background:#15151c}}
 .n{{font:800 2.2rem/1 Sora,system-ui;color:#FACC15;min-width:42px}}h2{{font:700 1.2rem/1.3 Sora,system-ui;margin:0 0 4px}}
