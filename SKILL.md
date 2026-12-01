@@ -12,7 +12,7 @@ python3 radar.py --angulos            # 6 pautas + ângulo em PT (claude -p, ass
 python3 radar.py --dry                # só olhar, sem gravar e sem ângulo
 python3 radar.py --horas 48 --n 8     # janela maior, mais pautas
 ```
-Saída: `~/projetos/output/radar-pautas/<data>/pautas.md`, `pautas.json`, `radar.html`.
+Saída: `~/projetos/output/arckhe-radar-pautas/<data>/pautas.md`, `pautas.json`, `radar.html`.
 
 ## Como ler o resultado
 - **Nota**: (fontes − 1) × 3 + recência × 2 + 1,5 se fonte oficial + 0,8 se cita empresa/produto conhecido, × peso da fonte. Mesma notícia em 3 sites pesa mais que 1 site sozinho.

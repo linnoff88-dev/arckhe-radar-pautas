@@ -21,7 +21,7 @@ python3 radar.py --dry          # ver los 6 temas sin guardar
 python3 radar.py --angulos      # guardar + titular/gancho/formato en PT (Claude Code)
 ```
 
-Abre `~/projetos/output/radar-pautas/<data>/radar.html` en el navegador.
+Abre `~/projetos/output/arckhe-radar-pautas/<data>/radar.html` en el navegador.
 
 | Opción | Hace |
 |---|---|

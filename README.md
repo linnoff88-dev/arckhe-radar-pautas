@@ -1,8 +1,8 @@
 ï»¿# radar-pautas
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -27,7 +27,7 @@ python3 radar.py --dry          # olhar as 6 pautas sem gravar
 python3 radar.py --angulos      # gravar + manchete/gancho/formato em PT (Claude Code)
 ```
 
-Abra `~/projetos/output/radar-pautas/<data>/radar.html` no navegador.
+Abra `~/projetos/output/arckhe-radar-pautas/<data>/radar.html` no navegador.
 
 | OpêÂ§êÂ£o | Faz |
 |---|---|
@@ -65,6 +65,6 @@ LicenêÂ§a: MIT.
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

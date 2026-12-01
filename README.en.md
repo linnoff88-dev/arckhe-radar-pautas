@@ -21,7 +21,7 @@ python3 radar.py --dry          # olhar as 6 pautas sem gravar
 python3 radar.py --angulos      # gravar + manchete/gancho/formato em PT (Claude Code)
 ```
 
-Open `~/projetos/output/radar-pautas/<data>/radar.html` in your browser.
+Open `~/projetos/output/arckhe-radar-pautas/<data>/radar.html` in your browser.
 
 | Option | Does |
 |---|---|

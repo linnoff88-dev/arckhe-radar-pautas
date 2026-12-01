@@ -8,7 +8,7 @@ Uso:
   python3 radar.py --horas 48 --n 8     # janela e quantidade
   python3 radar.py --sem-github         # sem os repositórios em alta do GitHub
 
-Saída: ~/projetos/output/radar-pautas/<AAAA-MM-DD>/pautas.json, pautas.md e radar.html
+Saída: ~/projetos/output/arckhe-radar-pautas/<AAAA-MM-DD>/pautas.json, pautas.md e radar.html
 Só lê páginas públicas (RSS) e o GitHub pelo `gh`. Nenhuma chave de API.
 """
 import argparse
