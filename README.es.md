@@ -1,6 +1,6 @@
 # radar-pautas
 
-[![radar-pautas — las 6 pautas de IA del día](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-radar-pautas/guia/es/)
+[![radar-pautas — las 6 pautas de IA del día](https://linnoff88-dev.github.io/arckhe-radar-pautas/guia/)](https://linnoff88-dev.github.io/arckhe-radar-pautas/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 Español**
 
